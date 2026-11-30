@@ -1,0 +1,10 @@
+build/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+shots_test/
+docs/_preview/
+*.log
+screenshots/manual_*.png
